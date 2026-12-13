@@ -1,0 +1,18 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+	int a=51234567890987654323456789987654398765432123456789876543212345677777777777777779999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999977777777777777777777777777777777777888888888888888888888888888888888888777777777777777777777777745678;
+	float b=6.9987;
+	double d=1.12345678987;
+	long l=98765432198765432345678987654345678;
+	char c='a';
+	string s="ahmedseawedrfghjiufyhjkoudxcvbnjkhifgxcvbnkjgfhcgxcvbnmkjhgfhgxcvbnmkjhgfcxv bnmkjhgfcxvbnmkjhgfdxcvbnmkjhygfdcvrtyhgsartyujhgfduiuytruiuytrejhgfdjbvcvmcxuytfdfuyfdsfuyhgfdfhjhgfcfghjjhgfxdfgufdstuytresertyuytfdsdfhgfdxzxhjhvcxcvmnbvcdsyuytfdyfdfyufdsduytdsuytrdsuytrdsuytrdsasuytdsastuydsayuydsytrdsiuytfdsoiuygfdoiugfddyuiytdyiuytrsyuigfdsdhgfdsdffdsajhgfdujhgfdujhgfdjhgfcdxujhgfdsxzjhgfdxszjhgfdxzjhgfdxzfdsaytreaawertyuiop[poiuytrewqwertyuiopoiuytrewaASDFGHJKUYTREWAZXCHJKLOIUYTREDFPOIUYTRESDFHJKIUYTRESADFHJKLOIUYTRESAZXCIUYTRDSAZXCHJKFDSAZXCJHGGFDHGFDSZXCVHJGFDSZXCVHJHGFDZXVJHGFDXCVHJUYTRDXCVHJIUYTRFDSXCKIUYTFDSXCVHJKIUYTRFDSXCVJUYTFDSXCVBKJIUYHTGFDXCVBJHGFDSXCVBJHGFDXCVBNKJHYGTFRDSXVBJHGFDX] bnjkhgfcvbnmkjhgfcvbnmkjhgvcvbnjhgvr";
+	
+	cout<<a<<"\n";
+		cout<<b<<"\n";
+			cout<<d<<"\n";
+				cout<<l<<"\n";
+					cout<<c<<"\n";
+						cout<<s<<"\n";
+}
